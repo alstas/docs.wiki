@@ -2,6 +2,13 @@ Welcome to the docs wiki!
 
 # Virtualbox
 
+## Be able to use the connection of your Host
+Virtualbox v5
+
+1. Go to your Virtual Machine Settings -> Network -> Choose Adapter 1 
+* set Attached to be equal to "Bridged Adapter"
+* and Name that should be equal to your current active adapter on the Host. Check it by "ifconfig"
+
 ## Making Host service available on Guest.
 
 Virtualbox v5
