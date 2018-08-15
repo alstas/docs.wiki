@@ -2,6 +2,10 @@ Welcome to the docs wiki!
 
 # Virtualbox
 
+## Configuring Clipboard 
+
+[Link](https://4sysops.com/archives/virtualbox-copy-and-paste-not-working/)
+
 ## Be able to use the connection of your Host
 Virtualbox v5
 
