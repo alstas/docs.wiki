@@ -32,3 +32,7 @@ vboxnet0: flags=8943<UP,BROADCAST,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500
 Find the name of your created Host Network in step 1 and you need to get your ip address for that adapter
 
 4. Use this ap address on your Guest to be able to reach your Host machine's services
+
+## Be able to connect from your Host to Guest's webserver
+
+[Article](https://aruljohn.com/info/virtualbox-access-guest-from-host-nat/)
